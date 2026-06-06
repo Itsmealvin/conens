@@ -1,0 +1,85 @@
+<html>
+    <body style="background-color: rgb(239, 238, 237);">
+    <div style="border-style: solid;display: flex;">   
+        <img src="https://imgs.search.brave.com/ytqjrptefiA_1hLAQT8Tq3WNozfGhPsAGuccD_VxSXc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/aWNvbnNjb3V0LmNv/bS9pY29uL2ZyZWUv/cG5nLTI1Ni9mcmVl/LWFtYXpvbi1pY29u/LXN2Zy1kb3dubG9h/ZC1wbmctMTkxMjA1/OC5wbmc_Zj13ZWJw/Jnc9MTI4" style="width: 25px;">     
+        <input type="text" onclick="" placeholder="search bar">     
+        <span style="margin-left: 700px;">
+            <a href="/">About us</a>
+            <a href="/">contact</a>
+            <a href="/">signup</a>
+            <a href="/">login</a>
+        </span>
+    </div>
+    <div style="display: flex;border-style:solid;">
+        <div>
+            <h3>  Total item : 3</h3>
+        </div>
+        <div style="display: flex; ">
+            <span id="1" style="border-style: solid;">
+                <div>
+                    <img src="https://imgs.search.brave.com/DAvNsQudM5Si0lt3MRNnWGpOTKxCLuo8iXkIrypUF5Y/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTUy/Nzk3Njc4L3Bob3Rv/L3Blbi1zdGFuZGlu/Zy13aXRob3V0LWFu/eS1iYWxhbmNlLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz1E/WVRSLWEyUkxmU29T/N3FkYTVXbHJfV05U/c2NVRGY3QjhKOENE/eUtubElJPQ" style="width: 250px;">
+                </div>
+                <div style="display: flex">
+                    <span>pen1</span>
+                    <div style="padding-left: 200px;" id="priceid">
+                        20
+                    </div>
+                </div>
+                <div style="display: flex;justify-content: center;">
+                    <button onclick="additem(1)">+</button>
+                </div>
+            </span>
+             <span id="2" style="border-style: solid;">
+                <div>
+                    <img src="https://imgs.search.brave.com/DAvNsQudM5Si0lt3MRNnWGpOTKxCLuo8iXkIrypUF5Y/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTUy/Nzk3Njc4L3Bob3Rv/L3Blbi1zdGFuZGlu/Zy13aXRob3V0LWFu/eS1iYWxhbmNlLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz1E/WVRSLWEyUkxmU29T/N3FkYTVXbHJfV05U/c2NVRGY3QjhKOENE/eUtubElJPQ" style="width: 250px;">
+                </div>
+                <div style="display: flex">
+                    <span>pen2</span>  
+                    <div style="padding-left: 200px;">
+                        30
+                    </div>
+                </div>
+                <div style="display: flex;justify-content: center;">
+                    <button onclick="additem(2)">+</button>
+                </div>
+            </span>
+             <span id="3" style="border-style:solid;">
+                <div>
+                    <img src="https://imgs.search.brave.com/DAvNsQudM5Si0lt3MRNnWGpOTKxCLuo8iXkIrypUF5Y/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTUy/Nzk3Njc4L3Bob3Rv/L3Blbi1zdGFuZGlu/Zy13aXRob3V0LWFu/eS1iYWxhbmNlLmpw/Zz9zPTYxMng2MTIm/dz0wJms9MjAmYz1E/WVRSLWEyUkxmU29T/N3FkYTVXbHJfV05U/c2NVRGY3QjhKOENE/eUtubElJPQ" style="width: 250px;">
+                </div>
+                <div style="display: flex">
+                    <span>Pen3</span>
+                    <div style="padding-left: 200px;">
+                        60
+                    </div>
+                </div>
+                <div style="display: flex;justify-content: center;">
+                    <button onclick="additem(3)">+</button>
+                </div>
+            </span>
+        </div>
+        <div id="amount">
+            total amount =>
+            <div id="amt"style="padding-right: 50px;">
+            0
+            </div id="Finalp">
+             price => 
+            <div id ="Totalprice">
+            0
+            </div>
+        </div>
+    </div>
+    <script>
+        let count = 0 
+        function additem(index)
+        {
+            count = count+1
+            document.getElementById("amt").innerHTML = count
+            const price = document.getElementById(index)
+            const fi = price.document.getElementById("price")
+            document.getElementById("Finalp").innerHTML = "<div>"+ fi +"</div>"
+        } 
+        
+    </script>
+    </body>
+</html>
